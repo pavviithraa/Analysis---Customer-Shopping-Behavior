@@ -1,4 +1,13 @@
 **Customer Shopping Behavior Analysis**
+
+**Key Insights**
+
+1. Subscribed customers contribute higher total revenue compared to non-subscribers
+2. Loyal customers form a smaller segment but contribute significantly to revenue
+3. Certain products rely heavily on discounts, while others sell well without them
+4. Faster shipping options are associated with higher average purchase values
+5. Middle-aged and senior customers contribute a major share of total revenue
+
 **Overview:**
 
 This project focuses on analyzing customer shopping behavior to uncover insights related to purchasing patterns, customer demographics, loyalty, discounts, subscriptions, and product performance. The analysis simulates a real-world data analyst workflow, starting from raw data cleaning and preprocessing to database integration and SQL-based business analysis.
@@ -68,11 +77,3 @@ The following business questions were answered using SQL:
 10. Revenue contribution by age group
 
 Advanced SQL concepts such as CTEs, subqueries, aggregations, and window functions were used.
-
-**Key Insights**
-
-1. Subscribed customers contribute higher total revenue compared to non-subscribers
-2. Loyal customers form a smaller segment but contribute significantly to revenue
-3. Certain products rely heavily on discounts, while others sell well without them
-4. Faster shipping options are associated with higher average purchase values
-5. Middle-aged and senior customers contribute a major share of total revenue
